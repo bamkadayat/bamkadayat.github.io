@@ -1,3 +1,5 @@
+import { experienceTech } from "@/lib/data";
+
 export default function Experience({ dict }: { dict: any }) {
   return (
     <div>
@@ -18,6 +20,24 @@ export default function Experience({ dict }: { dict: any }) {
             <p className="text-gray-400 leading-relaxed mt-3">
               {item.description}
             </p>
+
+            {item.highlights?.length > 0 && (
+              <ul className="mt-4 space-y-2 list-[square] pl-5 text-gray-400 leading-relaxed marker:text-[#FFA324]">
+                {item.highlights.map((highlight: string, i: number) => (
+                  <li key={i}>{highlight}</li>
+                ))}
+              </ul>
+            )}
+
+            {item.id && experienceTech[item.id] && (
+              <div className="flex flex-wrap gap-3 mt-4">
+                {experienceTech[item.id].map((tech) => (
+                  <span key={tech} className="text-xs text-gray-400 font-mono">
+                    {tech}
+                  </span>
+                ))}
+              </div>
+            )}
           </div>
         ))}
       </div>

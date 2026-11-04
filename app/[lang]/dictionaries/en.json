@@ -10,9 +10,9 @@
     "work": "Work"
   },
   "about": {
-    "intro": "I'm a frontend developer and UI/UX designer who loves building digital experiences that feel as good as they look. I care about the little details and write clean, maintainable code, turning ideas into fast, friendly web apps.",
-    "currentWork": "Currently, I'm working as a full-stack developer at Oblinor, where I lead frontend development and contribute to building scalable web solutions using TypeScript, React, Next.js, and Vue.js.",
-    "design": "Good design isn't just appearance it's how something works and feels. Every project is a chance to solve real problems and make someone's day a bit easier.",
+    "intro": "I'm a full-stack developer with a strong focus on frontend and UI/UX design. I love building digital experiences that feel as good as they look. I care about the little details and write clean, maintainable code, turning ideas into fast, friendly web apps.",
+    "currentWork": "Most recently, I worked at Oblinor, where I led frontend development and also built the backend services and APIs behind the platform, using TypeScript, React, Next.js, Vue.js, and Node.js.",
+    "design": "Good design isn't just appearance — it's how something works and feels. Every project is a chance to solve real problems and make someone's day a bit easier.",
     "personal": "When I'm not coding, I'm cycling, playing football, hanging out with my wife and two kids, or running the trails between Haraløkka and Østmarksetra.",
     "techTitle": "Technical Skills",
     "technologies": {
@@ -57,10 +57,31 @@
   "experience": {
     "items": [
       {
-        "title": "Frontend Developer",
+        "id": "zitol",
+        "title": "Full-Stack Developer (Freelance)",
+        "location": "Zitol, Norway",
+        "description": "Developing Zitol, a transport and delivery platform that takes every job from booking to signed delivery in one system, with dedicated tools for administrators, drivers, and customers.",
+        "highlights": [
+          "Building the admin dashboard for jobs, drivers, customers, deviations, and invoicing data",
+          "Developing the mobile driver flow: the day's jobs in route order, one-tap pickup and delivery, photo and signature capture",
+          "Building the customer portal for booking deliveries with address and time window, and following their status",
+          "Automated proof of delivery as a PDF with photo and signature",
+          "Order intake from the customer portal, phone, and file import"
+        ],
+        "date": "Oct 2026 - Present"
+      },
+      {
+        "title": "Full-Stack Developer (Frontend Focus)",
         "location": "Oblinor AS, Oslo, Norway",
-        "description": "Developing and maintaining a crowdfunding platform used by thousands of users across Norway. Over the past year, I've expanded my role to include full-stack development, handling both frontend and backend tasks.",
-        "date": "August 2020 - Present"
+        "description": "Joined as a frontend developer and grew into a full-stack role, building Oblinor’s investor dashboard and admin system for a crowdlending platform that connected private investors with borrowers across Norway.",
+        "highlights": [
+          "Built and maintained the investor dashboard, admin tools, and the backend services behind them",
+          "Created reusable UI components and the foundations of our design system",
+          "Championed accessibility and universal design (WCAG), with screen-reader testing",
+          "Designed REST APIs for investment flows and financial data",
+          "Improved performance and loading speed across the platform"
+        ],
+        "date": "Aug 2020 - Oct 2026"
       },
       {
         "title": "Web Developer",
@@ -74,7 +95,7 @@
         "description": "Developed and maintained websites for clients with a focus on timely delivery and code quality.",
         "date": "Des 2013 - Juni 2014"
       },
-          {
+      {
         "title": "Internship",
         "location": "Access Keys Pvt. Ltd. Kathmandu, Nepal",
         "description": "Completed web development internship focused on full-stack fundamentals.",
@@ -84,6 +105,10 @@
   },
   "work": {
     "items": [
+      {
+        "title": "Zitol",
+        "description": "Transport and delivery platform covering booking, driver dispatch, delivery tracking, and signed proof of delivery, with an admin dashboard, a mobile driver app, and a customer portal."
+      },
       {
         "title": "Oblinor Equity Hub",
         "description": "Equity management platform for tracking shareholdings, investments, and ownership."

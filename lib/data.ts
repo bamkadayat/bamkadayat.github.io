@@ -10,8 +10,19 @@ export const currentCompany = {
   url: "https://oblinor.no",
 } as const;
 
+// Tech stack per experience entry, keyed by the item's "id" in the dictionaries
+export const experienceTech: Record<string, string[]> = {
+  zitol: ["React", "TypeScript", "Node.js", "Express", "Prisma", "PostgreSQL"],
+};
+
 // Static data (tags, urls, images) that don't need translation
 export const worksStaticData = [
+  {
+    tags: ["React", "TypeScript", "Node.js", "Express", "Prisma", "PostgreSQL"],
+    imageUrl: "/images/zitol.gif",
+    liveUrl: "https://zitol.no",
+    githubUrl: undefined,
+  },
   {
     tags: ["Next.js", "TypeScript", "React", "Node.js", "PostgreSQL", "Prisma", "Tailwind"],
     imageUrl: "/images/oblinor-equity-hub.gif",

@@ -60,7 +60,7 @@ export default function Works({ dict }: { dict: any }) {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-gray-400 hover:text-[#FFA324] transition-colors"
-                      aria-label="View source code"
+                      aria-label={dict.a11y.viewSource}
                     >
                       <FiGithub size={22} />
                     </a>
@@ -71,7 +71,7 @@ export default function Works({ dict }: { dict: any }) {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-gray-400 hover:text-[#FFA324] transition-colors"
-                      aria-label="View live site"
+                      aria-label={dict.a11y.viewLive}
                     >
                       <FiExternalLink size={22} />
                     </a>

@@ -35,7 +35,7 @@ export default function MobileHeader({ dict, lang }: { dict: any; lang: string }
         >
           <BsLinkedin size={24} />
         </a>
-        <LanguageSwitcher currentLang={lang} />
+        <LanguageSwitcher currentLang={lang} dict={dict} />
       </div>
     </div>
   );

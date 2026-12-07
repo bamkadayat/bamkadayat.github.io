@@ -83,7 +83,7 @@ export default function Sidebar({ activeSection, handleNavClick, dict, lang }: S
         >
           <BsLinkedin size={24} />
         </a>
-        <LanguageSwitcher currentLang={lang} />
+        <LanguageSwitcher currentLang={lang} dict={dict} />
       </div>
     </aside>
   );

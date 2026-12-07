@@ -138,5 +138,13 @@
       }
     ]
   },
+  "a11y": {
+    "viewSource": "View source code",
+    "viewLive": "View live site",
+    "switchTo": {
+      "en": "Switch to English",
+      "no": "Switch to Norwegian"
+    }
+  },
   "footer": ""
 }

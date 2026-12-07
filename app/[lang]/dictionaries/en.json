@@ -10,10 +10,9 @@
     "work": "Work"
   },
   "about": {
-    "intro": "I'm a full-stack developer with a strong focus on frontend and UI/UX design. I love building digital experiences that feel as good as they look. I care about the little details and write clean, maintainable code, turning ideas into fast, friendly web apps.",
-    "currentWork": "Most recently, I worked at Oblinor, where I led frontend development and also built the backend services and APIs behind the platform, using TypeScript, React, Next.js, Vue.js, and Node.js.",
-    "design": "Good design isn't just appearance — it's how something works and feels. Every project is a chance to solve real problems and make someone's day a bit easier.",
-    "personal": "When I'm not coding, I'm cycling, playing football, hanging out with my wife and two kids, or running the trails between Haraløkka and Østmarksetra.",
+    "intro": "I build products people can actually use.\nI care about the details most people never notice – until they're missing.",
+    "summary": "I'm a full-stack developer in Oslo with a focus on frontend and UX. At Oblinor, I built the investor portal, real-time dashboards and an AI agent that kept investors' data private. Today I work as a consultant, shipping products from idea to production – AI-first, with Claude Code. With a master's in Universal Design, I build so everyone can use what I make.",
+    "personal": "Off the keyboard, I'm on my bike, on the football pitch, or with my wife and two kids.",
     "techTitle": "Technical Skills",
     "technologies": {
       "frontend": {

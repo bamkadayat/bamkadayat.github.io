@@ -2,11 +2,9 @@ export default function About({ dict }: { dict: any }) {
   return (
     <div>
       <div className="space-y-4 text-gray-300 leading-7">
-        <p>{dict.about.intro}</p>
+        <p className="whitespace-pre-line">{dict.about.intro}</p>
 
-        <p>{dict.about.currentWork}</p>
-
-        <p>{dict.about.design}</p>
+        <p>{dict.about.summary}</p>
 
         <p>{dict.about.personal}</p>
       </div>
